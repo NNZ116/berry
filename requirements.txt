@@ -1,0 +1,8 @@
+# 剪刀石頭布手勢辨識專案 - 統一環境套件清單
+# 可直接執行: pip install -r requirements.txt
+
+numpy
+opencv-python
+scikit-learn
+joblib
+mediapipe
